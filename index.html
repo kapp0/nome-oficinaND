@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dossiê de Naming - Oficina Especializada em Pick-ups">
+    <title>Naming Project | Oficina Pick-up Especializada</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Saira+Extra+Condensed:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-badge">DOSSIÊ ESTRATÉGICO V2.0</span>
+            <h1>Projeto de <span class="highlight">Naming</span></h1>
+            <p class="hero-subtitle">Oficina Especializada em Pick-ups & Veículos até 10 Anos</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">15</span>
+                    <span class="stat-label">Top Nomes</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">9</span>
+                    <span class="stat-label">Paletas</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">Gerador AI</span>
+                </div>
+            </div>
+            <a href="#top15" class="cta-button">Ver Propostas</a>
+        </div>
+    </header>
+
+    <!-- DNA Section -->
+    <section class="section dna-section">
+        <div class="container">
+            <h2 class="section-title">O DNA da Marca</h2>
+            <div class="dna-grid">
+                <div class="dna-card">
+                    <div class="dna-icon">🎯</div>
+                    <h3>Core Business</h3>
+                    <p>Foco técnico em <strong>Pick-ups</strong> e carros até 10 anos. Conhecimento profundo onde outros
+                        falham.</p>
+                </div>
+                <div class="dna-card">
+                    <div class="dna-icon">👤</div>
+                    <h3>Arquétipo</h3>
+                    <p><strong>O Criador/Governante:</strong> Autoridade, controle e competência técnica absoluta.</p>
+                </div>
+                <div class="dna-card">
+                    <div class="dna-icon">🔊</div>
+                    <h3>Engenharia Fonética</h3>
+                    <p>Sons plosivos fortes (K, T, P, G). Estrutura curta, 1-2 sílabas. Influência alemã e inglesa.</p>
+                </div>
+                <div class="dna-card">
+                    <div class="dna-icon">💎</div>
+                    <h3>Valores</h3>
+                    <p><strong>Honestidade radical</strong>, transparência total e confiança absoluta. Fim da tentativa
+                        e erro.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Name Generator Section -->
+    <section id="generator" class="section generator-section">
+        <div class="container">
+            <h2 class="section-title">Gerador <span class="highlight">Inteligente</span></h2>
+            <p class="section-subtitle">Algoritmo de Machine Learning treinado com as raízes fonéticas e semânticas do
+                briefing</p>
+
+            <div class="generator-box">
+                <div class="generator-controls">
+                    <div class="control-group">
+                        <label>Estilo Principal</label>
+                        <select id="style-select">
+                            <option value="german">🇩🇪 German Engineering</option>
+                            <option value="alpha">⚡ Alpha/Dominância</option>
+                            <option value="tech">💻 Tech & Future</option>
+                            <option value="heavy">🔧 Heavy Duty</option>
+                            <option value="trust">🤝 Confiança</option>
+                            <option value="ndb">⭐ Iniciais NDB</option>
+                            <option value="random">🎲 Aleatório</option>
+                        </select>
+                    </div>
+                    <div class="control-group">
+                        <label>Tamanho do Nome</label>
+                        <select id="length-select">
+                            <option value="short">Curto (4-5 letras)</option>
+                            <option value="medium">Médio (6-8 letras)</option>
+                            <option value="long">Composto (9+ letras)</option>
+                            <option value="any">Qualquer</option>
+                        </select>
+                    </div>
+                    <button id="generate-btn" class="generate-button">
+                        <span class="btn-icon">⚡</span>
+                        <span class="btn-text">GERAR NOME</span>
+                    </button>
+                </div>
+
+                <div class="generated-result" id="generated-result">
+                    <span class="result-label">Clique em gerar para criar um nome</span>
+                    <span class="result-name" id="result-name">---</span>
+                    <span class="result-meaning" id="result-meaning"></span>
+                </div>
+
+                <div class="history-section">
+                    <div class="history-header">
+                        <h4>📋 Histórico de Nomes Gerados</h4>
+                        <span class="history-count" id="history-count">0/50</span>
+                        <button id="clear-history" class="clear-btn">Limpar</button>
+                    </div>
+                    <div class="history-list" id="history-list">
+                        <p class="history-empty">Nenhum nome gerado ainda...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top 15 Section -->
+    <section id="top15" class="section top5-section">
+        <div class="container">
+            <h2 class="section-title">Top 15 <span class="highlight">Recomendações</span></h2>
+            <p class="section-subtitle">Nomes selecionados com base em psicologia visual, fonética e semântica</p>
+
+            <!-- 1. KRAFT -->
+            <article class="brand-card gold">
+                <div class="brand-rank">🥇</div>
+                <div class="brand-content">
+                    <div class="brand-logo">
+                        <img src="assets/logo_kraft_1769750569622.png" alt="Logo KRAFT">
+                    </div>
+                    <div class="brand-info">
+                        <h3 class="brand-name">KRAFT</h3>
+                        <p class="brand-tagline">Engenharia Alemã</p>
+                        <p class="brand-description">Palavra alemã definitiva para <strong>força/potência</strong>.
+                            O 'K' inicial e 'T' final são plosivos que transmitem impacto e solidez.
+                            Fontes largas acentuam a percepção de robustez.</p>
+                        <div class="brand-tags">
+                            <span class="tag tag-german">Alemão</span>
+                            <span class="tag tag-power">Potência</span>
+                            <span class="tag tag-short">4 Letras</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 2. APEX -->
+            <article class="brand-card silver">
+                <div class="brand-rank">🥈</div>
+                <div class="brand-content">
+                    <div class="brand-logo">
+                        <img src="assets/logo_apex_1769750584711.png" alt="Logo APEX">
+                    </div>
+                    <div class="brand-info">
+                        <h3 class="brand-name">APEX</h3>
+                        <p class="brand-tagline">O Topo da Performance</p>
+                        <p class="brand-description">Representa o ápice, o predador alfa. Visualmente simétrico
+                            (A-P-E-X).
+                            O 'X' final adiciona modernidade e tech appeal. Perfeito para estilo clean/Apple.</p>
+                        <div class="brand-tags">
+                            <span class="tag tag-alpha">Alpha</span>
+                            <span class="tag tag-modern">Moderno</span>
+                            <span class="tag tag-short">4 Letras</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 3. TORQ -->
+            <article class="brand-card bronze">
+                <div class="brand-rank">🥉</div>
+                <div class="brand-content">
+                    <div class="brand-logo">
+                        <img src="assets/logo_torq_1769750599691.png" alt="Logo TORQ">
+                    </div>
+                    <div class="brand-info">
+                        <h3 class="brand-name">TORQ</h3>
+                        <p class="brand-tagline">Potência Real</p>
+                        <p class="brand-description">A linguagem universal das <strong>Pick-ups</strong>. Torque é a
+                            métrica
+                            que todo dono de caminhonete conhece. O 'Q' único diferencia e moderniza.</p>
+                        <div class="brand-tags">
+                            <span class="tag tag-pickup">Pick-up</span>
+                            <span class="tag tag-power">Torque</span>
+                            <span class="tag tag-tech">Único</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 4. STARK -->
+            <article class="brand-card">
+                <div class="brand-rank">4</div>
+                <div class="brand-content">
+                    <div class="brand-logo">
+                        <img src="assets/logo_stark_1769750612780.png" alt="Logo STARK">
+                    </div>
+                    <div class="brand-info">
+                        <h3 class="brand-name">STARK</h3>
+                        <p class="brand-tagline">Mecânica de Precisão</p>
+                        <p class="brand-description">Alemão para <strong>"forte"</strong>. Conexão com cultura pop (Tony
+                            Stark =
+                            tecnologia de ponta). Monossílabo memorável que evoca engenharia de precisão.</p>
+                        <div class="brand-tags">
+                            <span class="tag tag-german">Alemão</span>
+                            <span class="tag tag-tech">Tech</span>
+                            <span class="tag tag-modern">Pop Culture</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 5. TRUSTEK -->
+            <article class="brand-card">
+                <div class="brand-rank">5</div>
+                <div class="brand-content">
+                    <div class="brand-logo">
+                        <img src="assets/logo_trustek_1769750626387.png" alt="Logo TRUSTEK">
+                    </div>
+                    <div class="brand-info">
+                        <h3 class="brand-name">TRUSTEK</h3>
+                        <p class="brand-tagline">Confiança Técnica</p>
+                        <p class="brand-description"><strong>Trust</strong> (Confiança) + <strong>Tech</strong>
+                            (Tecnologia).
+                            Os dois valores inegociáveis do briefing unidos. Alta probabilidade de disponibilidade no
+                            INPI.</p>
+                        <div class="brand-tags">
+                            <span class="tag tag-trust">Confiança</span>
+                            <span class="tag tag-tech">Tech</span>
+                            <span class="tag tag-hybrid">Original</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 6. TITAN -->
+            <article class="brand-card">
+                <div class="brand-rank">6</div>
+                <div class="brand-content">
+                    <div class="brand-logo">
+                        <img src="assets/logo_titan_1769750696354.png" alt="Logo TITAN">
+                    </div>
+                    <div class="brand-info">
+                        <h3 class="brand-name">TITAN</h3>
+                        <p class="brand-tagline">Força Mitológica</p>
+                        <p class="brand-description">Os Titãs eram gigantes imortais. Transmite <strong>escala
+                                massiva</strong> e
+                            poder incomparável. Ideal para veículos pesados e pick-ups full-size.</p>
+                        <div class="brand-tags">
+                            <span class="tag tag-alpha">Gigante</span>
+                            <span class="tag tag-power">Poder</span>
+                            <span class="tag tag-short">5 Letras</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 7. ALPHATEK -->
+            <article class="brand-card">
+                <div class="brand-rank">7</div>
+                <div class="brand-content">
+                    <div class="brand-logo">
+                        <img src="assets/logo_alphatek_1769750666223.png" alt="Logo ALPHATEK">
+                    </div>
+                    <div class="brand-info">
+                        <h3 class="brand-name">ALPHATEK</h3>
+                        <p class="brand-tagline">Líder Tecnológico</p>
+                        <p class="brand-description"><strong>Alpha</strong> (líder do grupo) + <strong>Tek</strong>
+                            (tecnologia).
+                            Posiciona a oficina como líder de mercado com abordagem tecnológica diferenciada.</p>
+                        <div class="brand-tags">
+                            <span class="tag tag-alpha">Alpha</span>
+                            <span class="tag tag-tech">Tech</span>
+                            <span class="tag tag-modern">Liderança</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 8. IRONGRAD -->
+            <article class="brand-card">
+                <div class="brand-rank">8</div>
+                <div class="brand-content">
+                    <div class="brand-logo">
+                        <img src="assets/logo_irongrad_1769750649812.png" alt="Logo IRONGRAD">
+                    </div>
+                    <div class="brand-info">
+                        <h3 class="brand-name">IRONGRAD</h3>
+                        <p class="brand-tagline">Ferro & Precisão</p>
+                        <p class="brand-description"><strong>Iron</strong> (ferro/indestrutível) + <strong>Grad</strong>
+                            (grau/nível alemão).
+                            Combina a durabilidade do ferro com a precisão da engenharia alemã.</p>
+                        <div class="brand-tags">
+                            <span class="tag tag-german">Híbrido</span>
+                            <span class="tag tag-power">Ferro</span>
+                            <span class="tag tag-trust">Durável</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 9. KRAFTWERK -->
+            <article class="brand-card">
+                <div class="brand-rank">9</div>
+                <div class="brand-content">
+                    <div class="brand-logo">
+                        <img src="assets/logo_kraftwerk_1769750681214.png" alt="Logo KRAFTWERK">
+                    </div>
+                    <div class="brand-info">
+                        <h3 class="brand-name">KRAFTWERK</h3>
+                        <p class="brand-tagline">Fábrica de Força</p>
+                        <p class="brand-description"><strong>Kraft</strong> (força) + <strong>Werk</strong>
+                            (fábrica/obra).
+                            Evoca engenharia industrial alemã. Som mais longo mas extremamente memorável.</p>
+                        <div class="brand-tags">
+                            <span class="tag tag-german">100% Alemão</span>
+                            <span class="tag tag-power">Industrial</span>
+                            <span class="tag tag-modern">Icônico</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 10. PRIMEFIX -->
+            <article class="brand-card">
+                <div class="brand-rank">10</div>
+                <div class="brand-content">
+                    <div class="brand-logo">
+                        <img src="assets/logo_primefix_1769750709919.png" alt="Logo PRIMEFIX">
+                    </div>
+                    <div class="brand-info">
+                        <h3 class="brand-name">PRIMEFIX</h3>
+                        <p class="brand-tagline">Solução Número 1</p>
+                        <p class="brand-description"><strong>Prime</strong> (primeiro/principal) + <strong>Fix</strong>
+                            (consertar).
+                            Comunica diretamente: a solução principal de conserto. Simples e eficaz.</p>
+                        <div class="brand-tags">
+                            <span class="tag tag-alpha">Primeiro</span>
+                            <span class="tag tag-trust">Solução</span>
+                            <span class="tag tag-short">8 Letras</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 11. CORETECH -->
+            <article class="brand-card">
+                <div class="brand-rank">11</div>
+                <div class="brand-content">
+                    <div class="brand-logo">
+                        <img src="assets/logo_coretech_1769750733008.png" alt="Logo CORETECH">
+                    </div>
+                    <div class="brand-info">
+                        <h3 class="brand-name">CORETECH</h3>
+                        <p class="brand-tagline">Núcleo Tecnológico</p>
+                        <p class="brand-description"><strong>Core</strong> (núcleo/essência) + <strong>Tech</strong>.
+                            Posiciona como o centro de excelência técnica. Visual limpo com apelo tecnológico.</p>
+                        <div class="brand-tags">
+                            <span class="tag tag-tech">Core</span>
+                            <span class="tag tag-modern">Clean</span>
+                            <span class="tag tag-trust">Essencial</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 12. DRIVETEK -->
+            <article class="brand-card">
+                <div class="brand-rank">12</div>
+                <div class="brand-content">
+                    <div class="brand-logo">
+                        <img src="assets/logo_drivetek_1769750748185.png" alt="Logo DRIVETEK">
+                    </div>
+                    <div class="brand-info">
+                        <h3 class="brand-name">DRIVETEK</h3>
+                        <p class="brand-tagline">Tecnologia em Movimento</p>
+                        <p class="brand-description"><strong>Drive</strong> (dirigir/conduzir) + <strong>Tek</strong>.
+                            Conecta diretamente com a experiência de dirigir. Ideal para oficina focada em performance.
+                        </p>
+                        <div class="brand-tags">
+                            <span class="tag tag-tech">Tech</span>
+                            <span class="tag tag-pickup">Direção</span>
+                            <span class="tag tag-modern">Movimento</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 13. STEELFORCE -->
+            <article class="brand-card">
+                <div class="brand-rank">13</div>
+                <div class="brand-content">
+                    <div class="brand-logo">
+                        <img src="assets/logo_stark_1769748824420.png" alt="Logo STEELFORCE">
+                    </div>
+                    <div class="brand-info">
+                        <h3 class="brand-name">STEELFORCE</h3>
+                        <p class="brand-tagline">Força do Aço</p>
+                        <p class="brand-description"><strong>Steel</strong> (aço) + <strong>Force</strong> (força).
+                            Dupla referência à resistência máxima. Nome que transmite indestrutibilidade.</p>
+                        <div class="brand-tags">
+                            <span class="tag tag-power">Aço</span>
+                            <span class="tag tag-alpha">Força</span>
+                            <span class="tag tag-trust">Durável</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 14. NDBTECH -->
+            <article class="brand-card featured">
+                <div class="brand-rank">⭐</div>
+                <div class="brand-content">
+                    <div class="brand-logo">
+                        <img src="assets/logo_trustek_1769748839420.png" alt="Logo NDBTECH">
+                    </div>
+                    <div class="brand-info">
+                        <h3 class="brand-name">NDB TECH</h3>
+                        <p class="brand-tagline">Iniciais com Tecnologia</p>
+                        <p class="brand-description"><strong>N</strong>ayara + <strong>D</strong>anilo +
+                            <strong>B</strong>artasson + Tech.
+                            Personaliza a marca com as iniciais dos sócios. Moderna e exclusiva.
+                        </p>
+                        <div class="brand-tags">
+                            <span class="tag tag-trust">Pessoal</span>
+                            <span class="tag tag-tech">Tech</span>
+                            <span class="tag tag-hybrid">Exclusivo</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 15. VELOX -->
+            <article class="brand-card">
+                <div class="brand-rank">15</div>
+                <div class="brand-content">
+                    <div class="brand-logo">
+                        <img src="assets/logo_apex_1769748796019.png" alt="Logo VELOX">
+                    </div>
+                    <div class="brand-info">
+                        <h3 class="brand-name">VELOX</h3>
+                        <p class="brand-tagline">Velocidade Latina</p>
+                        <p class="brand-description">Do latim <strong>velox</strong> (rápido/veloz). Som elegante com
+                            'X'
+                            final moderno. Transmite agilidade no serviço e resposta rápida.</p>
+                        <div class="brand-tags">
+                            <span class="tag tag-modern">Latim</span>
+                            <span class="tag tag-tech">Velocidade</span>
+                            <span class="tag tag-short">5 Letras</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Color Palettes Section -->
+    <section class="section palettes-section">
+        <div class="container">
+            <h2 class="section-title">Paletas <span class="highlight">Estratégicas</span></h2>
+            <p class="section-subtitle">Baseadas em neurociência e psicologia de cores para transmitir autoridade e
+                confiança</p>
+
+            <div class="palettes-grid">
+                <div class="palette-card">
+                    <div class="palette-preview">
+                        <div class="color-swatch" style="background: #0A1628;"></div>
+                        <div class="color-swatch" style="background: #1E3A5F;"></div>
+                        <div class="color-swatch" style="background: #C0C0C0;"></div>
+                    </div>
+                    <h3>AUTHORITY</h3>
+                    <p>Navy + Azul Corporativo + Prata</p>
+                    <span class="palette-mood">Confiança técnica, competência, estilo Apple</span>
+                </div>
+
+                <div class="palette-card">
+                    <div class="palette-preview">
+                        <div class="color-swatch" style="background: #000000;"></div>
+                        <div class="color-swatch" style="background: #1F1F1F;"></div>
+                        <div class="color-swatch" style="background: #2563EB;"></div>
+                    </div>
+                    <h3>POWER</h3>
+                    <p>Preto Profundo + Grafite + Azul Elétrico</p>
+                    <span class="palette-mood">Robustez, durabilidade, heavy duty</span>
+                </div>
+
+                <div class="palette-card">
+                    <div class="palette-preview">
+                        <div class="color-swatch" style="background: #121212;"></div>
+                        <div class="color-swatch" style="background: #E5E7EB;"></div>
+                        <div class="color-swatch" style="background: #D4AF37;"></div>
+                    </div>
+                    <h3>PREMIUM</h3>
+                    <p>Obsidian + Platina + Ouro</p>
+                    <span class="palette-mood">Luxo, sofisticação, excelência</span>
+                </div>
+
+                <div class="palette-card">
+                    <div class="palette-preview">
+                        <div class="color-swatch" style="background: #1A1A2E;"></div>
+                        <div class="color-swatch" style="background: #16213E;"></div>
+                        <div class="color-swatch" style="background: #E94560;"></div>
+                    </div>
+                    <h3>STEALTH</h3>
+                    <p>Midnight + Navy Escuro + Vermelho Tático</p>
+                    <span class="palette-mood">Agressivo, militar, performance extrema</span>
+                </div>
+
+                <div class="palette-card">
+                    <div class="palette-preview">
+                        <div class="color-swatch" style="background: #0D1117;"></div>
+                        <div class="color-swatch" style="background: #FFCC00;"></div>
+                        <div class="color-swatch" style="background: #DD0000;"></div>
+                    </div>
+                    <h3>GERMAN</h3>
+                    <p>Preto Germânico + Amarelo + Vermelho</p>
+                    <span class="palette-mood">Engenharia alemã, precisão, força</span>
+                </div>
+
+                <div class="palette-card">
+                    <div class="palette-preview">
+                        <div class="color-swatch" style="background: #2C3E50;"></div>
+                        <div class="color-swatch" style="background: #95A5A6;"></div>
+                        <div class="color-swatch" style="background: #F39C12;"></div>
+                    </div>
+                    <h3>INDUSTRIAL</h3>
+                    <p>Chumbo + Metal + Laranja Segurança</p>
+                    <span class="palette-mood">Trabalho pesado, oficina, maquinário</span>
+                </div>
+
+                <div class="palette-card">
+                    <div class="palette-preview">
+                        <div class="color-swatch" style="background: #0F0F0F;"></div>
+                        <div class="color-swatch" style="background: #00D4FF;"></div>
+                        <div class="color-swatch" style="background: #7B2CBF;"></div>
+                    </div>
+                    <h3>VELOCITY</h3>
+                    <p>Carbono + Cyan Neon + Roxo Esportivo</p>
+                    <span class="palette-mood">Velocidade, e-sports, modernidade extrema</span>
+                </div>
+
+                <div class="palette-card">
+                    <div class="palette-preview">
+                        <div class="color-swatch" style="background: #1B4965;"></div>
+                        <div class="color-swatch" style="background: #5FA8D3;"></div>
+                        <div class="color-swatch" style="background: #CAE9FF;"></div>
+                    </div>
+                    <h3>TRUST</h3>
+                    <p>Azul Profundo + Azul Céu + Azul Gelo</p>
+                    <span class="palette-mood">Confiança total, honestidade, transparência</span>
+                </div>
+
+                <div class="palette-card">
+                    <div class="palette-preview">
+                        <div class="color-swatch" style="background: #1C1C1C;"></div>
+                        <div class="color-swatch" style="background: #3D3D3D;"></div>
+                        <div class="color-swatch" style="background: #B8860B;"></div>
+                    </div>
+                    <h3>CARBON</h3>
+                    <p>Fibra Escura + Grafite + Bronze</p>
+                    <span class="palette-mood">Alta tecnologia, fibra de carbono, racing</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expanded Brainstorming Section -->
+    <section class="section brainstorm-section">
+        <div class="container">
+            <h2 class="section-title">Master List <span class="highlight">Completa</span></h2>
+            <p class="section-subtitle">+150 nomes gerados pelo algoritmo de construção semântica</p>
+
+            <div class="categories-grid">
+                <!-- GRUPO 1: German Engineering -->
+                <div class="category-card">
+                    <div class="category-header cat-a">
+                        <span class="category-letter">1</span>
+                        <h3>German Engineering</h3>
+                    </div>
+                    <ul class="names-list">
+                        <li><strong>KRAFT</strong> <span class="meaning">Força/Potência</span></li>
+                        <li><strong>KRAFTEK</strong> <span class="meaning">Kraft + Technik</span></li>
+                        <li><strong>STARK</strong> <span class="meaning">Forte</span></li>
+                        <li><strong>WERK</strong> <span class="meaning">Obra/Fábrica</span></li>
+                        <li><strong>TRIEB</strong> <span class="meaning">Propulsão (Antrieb)</span></li>
+                        <li><strong>AUTOTEK</strong> <span class="meaning">Auto + Technik</span></li>
+                        <li><strong>ZUND</strong> <span class="meaning">Ignição (Zündung)</span></li>
+                        <li><strong>GRAD</strong> <span class="meaning">Grau/Nível</span></li>
+                        <li><strong>BLITZ</strong> <span class="meaning">Raio/Rapidez</span></li>
+                        <li><strong>TANK</strong> <span class="meaning">Tanque/Resistência</span></li>
+                        <li><strong>VORTEK</strong> <span class="meaning">Vórtex + Technik</span></li>
+                        <li><strong>VOLK</strong> <span class="meaning">Povo (Volkswagen)</span></li>
+                    </ul>
+                </div>
+
+                <!-- GRUPO 2: Alpha/Dominância -->
+                <div class="category-card">
+                    <div class="category-header cat-b">
+                        <span class="category-letter">2</span>
+                        <h3>Linha Alpha</h3>
+                    </div>
+                    <ul class="names-list">
+                        <li><strong>APEX</strong> <span class="meaning">O auge/Predador alfa</span></li>
+                        <li><strong>TITAN</strong> <span class="meaning">Gigante mítico</span></li>
+                        <li><strong>PRIME</strong> <span class="meaning">Primeiro/Principal</span></li>
+                        <li><strong>MAGNO</strong> <span class="meaning">Grande/Imponente</span></li>
+                        <li><strong>SUPRA</strong> <span class="meaning">Superior</span></li>
+                        <li><strong>MAJOR</strong> <span class="meaning">Patente/Autoridade</span></li>
+                        <li><strong>MAXIM</strong> <span class="meaning">Máximo</span></li>
+                        <li><strong>IRON</strong> <span class="meaning">Ferro/Indestrutível</span></li>
+                        <li><strong>STEEL</strong> <span class="meaning">Aço/Confiável</span></li>
+                        <li><strong>CORE</strong> <span class="meaning">Núcleo/Essencial</span></li>
+                        <li><strong>PENTA</strong> <span class="meaning">Elite (cinco)</span></li>
+                        <li><strong>DOMINUS</strong> <span class="meaning">Senhor/Mestre</span></li>
+                    </ul>
+                </div>
+
+                <!-- GRUPO 3: Heavy Duty -->
+                <div class="category-card">
+                    <div class="category-header cat-d">
+                        <span class="category-letter">3</span>
+                        <h3>Heavy Duty / Pick-up</h3>
+                    </div>
+                    <ul class="names-list">
+                        <li><strong>TORQ</strong> <span class="meaning">Torque (métrica pick-up)</span></li>
+                        <li><strong>TRACTION</strong> <span class="meaning">Aderência/Força</span></li>
+                        <li><strong>AXLE</strong> <span class="meaning">Eixo (inglês)</span></li>
+                        <li><strong>GRIP</strong> <span class="meaning">Aderência</span></li>
+                        <li><strong>TRUCKFIX</strong> <span class="meaning">Conserto direto</span></li>
+                        <li><strong>GEAR</strong> <span class="meaning">Engrenagem</span></li>
+                        <li><strong>SHIFT</strong> <span class="meaning">Câmbio/Mudança</span></li>
+                        <li><strong>DURAMAX</strong> <span class="meaning">Durabilidade máxima</span></li>
+                        <li><strong>HARD</strong> <span class="meaning">Trabalho pesado</span></li>
+                        <li><strong>BRUTO</strong> <span class="meaning">Força honesta</span></li>
+                        <li><strong>ROTA</strong> <span class="meaning">Caminho/Exploração</span></li>
+                        <li><strong>DUTY</strong> <span class="meaning">Dever/Obrigação</span></li>
+                    </ul>
+                </div>
+
+                <!-- GRUPO 4: Tech & Future -->
+                <div class="category-card">
+                    <div class="category-header cat-c">
+                        <span class="category-letter">4</span>
+                        <h3>Tech & Future</h3>
+                    </div>
+                    <ul class="names-list">
+                        <li><strong>DRAX</strong> <span class="meaning">Agressivo + X</span></li>
+                        <li><strong>KORB</strong> <span class="meaning">Som Carbon</span></li>
+                        <li><strong>VEX</strong> <span class="meaning">3 letras, tech</span></li>
+                        <li><strong>RUSTON</strong> <span class="meaning">Robustez + Ton</span></li>
+                        <li><strong>NEXUS</strong> <span class="meaning">Conexão</span></li>
+                        <li><strong>ZION</strong> <span class="meaning">Futurista</span></li>
+                        <li><strong>ORYX</strong> <span class="meaning">Antílope resistente</span></li>
+                        <li><strong>KINET</strong> <span class="meaning">Cinética/Energia</span></li>
+                        <li><strong>VELOX</strong> <span class="meaning">Velocidade (latim)</span></li>
+                        <li><strong>MAKR</strong> <span class="meaning">Maker moderno</span></li>
+                        <li><strong>FLUX</strong> <span class="meaning">Fluxo/Movimento</span></li>
+                        <li><strong>VOLT</strong> <span class="meaning">Energia elétrica</span></li>
+                    </ul>
+                </div>
+
+                <!-- GRUPO 5: Combinações Algorítmicas -->
+                <div class="category-card">
+                    <div class="category-header cat-e">
+                        <span class="category-letter">5</span>
+                        <h3>Combinações Algorítmicas</h3>
+                    </div>
+                    <ul class="names-list">
+                        <li><strong>KRAFTFIX</strong> <span class="meaning">Kraft + Fix</span></li>
+                        <li><strong>STARKTEK</strong> <span class="meaning">Stark + Tek</span></li>
+                        <li><strong>IRONTEK</strong> <span class="meaning">Iron + Tek</span></li>
+                        <li><strong>ALPHAWORKS</strong> <span class="meaning">Alpha + Works</span></li>
+                        <li><strong>TORQFIX</strong> <span class="meaning">Torq + Fix</span></li>
+                        <li><strong>GEARTEK</strong> <span class="meaning">Gear + Tek</span></li>
+                        <li><strong>AXLETEK</strong> <span class="meaning">Axle + Tek</span></li>
+                        <li><strong>SHIFTX</strong> <span class="meaning">Shift + X</span></li>
+                        <li><strong>PROMAX</strong> <span class="meaning">Pro + Max</span></li>
+                        <li><strong>ALPHACAR</strong> <span class="meaning">Alpha + Car</span></li>
+                        <li><strong>COREFIX</strong> <span class="meaning">Core + Fix</span></li>
+                        <li><strong>PRIMETECH</strong> <span class="meaning">Prime + Tech</span></li>
+                    </ul>
+                </div>
+
+                <!-- GRUPO 6: Iniciais NDB -->
+                <div class="category-card featured">
+                    <div class="category-header cat-ndb">
+                        <span class="category-letter">★</span>
+                        <h3>Iniciais NDB</h3>
+                    </div>
+                    <p class="category-note">N = Nayara | D = Danilo | B = Bartasson</p>
+                    <ul class="names-list">
+                        <li><strong>NDAUTO</strong> <span class="meaning">ND + Auto</span></li>
+                        <li><strong>NDTEK</strong> <span class="meaning">ND + Tech</span></li>
+                        <li><strong>NDGRAD</strong> <span class="meaning">ND + Grad</span></li>
+                        <li><strong>NDBCAR</strong> <span class="meaning">NDB + Car</span></li>
+                        <li><strong>NDBWORKS</strong> <span class="meaning">NDB + Works</span></li>
+                        <li><strong>NDBFORCE</strong> <span class="meaning">NDB + Force</span></li>
+                        <li><strong>DBTEK</strong> <span class="meaning">DB + Tek</span></li>
+                        <li><strong>DBMEC</strong> <span class="meaning">DB + Mec</span></li>
+                        <li><strong>NDKraft</strong> <span class="meaning">ND + Kraft</span></li>
+                        <li><strong>NDBApex</strong> <span class="meaning">NDB + Apex</span></li>
+                        <li><strong>DBStark</strong> <span class="meaning">DB + Stark</span></li>
+                        <li><strong>NDBPrime</strong> <span class="meaning">NDB + Prime</span></li>
+                    </ul>
+                </div>
+
+                <!-- GRUPO 7: GRAD Combinations -->
+                <div class="category-card">
+                    <div class="category-header cat-f">
+                        <span class="category-letter">G</span>
+                        <h3>Linha GRAD</h3>
+                    </div>
+                    <ul class="names-list">
+                        <li><strong>ALPHAGRAD</strong> <span class="meaning">Alpha + Grad</span></li>
+                        <li><strong>PRIMEGRAD</strong> <span class="meaning">Prime + Grad</span></li>
+                        <li><strong>KRAFTGRAD</strong> <span class="meaning">Kraft + Grad</span></li>
+                        <li><strong>STARKGRAD</strong> <span class="meaning">Stark + Grad</span></li>
+                        <li><strong>IRONGRAD</strong> <span class="meaning">Iron + Grad</span></li>
+                        <li><strong>PROGRAD</strong> <span class="meaning">Pro + Grad</span></li>
+                        <li><strong>MAXGRAD</strong> <span class="meaning">Max + Grad</span></li>
+                        <li><strong>TOPGRAD</strong> <span class="meaning">Top + Grad</span></li>
+                        <li><strong>NDGRAD</strong> <span class="meaning">ND + Grad</span></li>
+                        <li><strong>NDBGRAD</strong> <span class="meaning">NDB + Grad</span></li>
+                        <li><strong>DBGRAD</strong> <span class="meaning">DB + Grad</span></li>
+                        <li><strong>APEXGRAD</strong> <span class="meaning">Apex + Grad</span></li>
+                    </ul>
+                </div>
+
+                <!-- GRUPO 8: Top Picks Algoritmo -->
+                <div class="category-card">
+                    <div class="category-header" style="background: linear-gradient(135deg, #2563EB, #1E3A5F);">
+                        <span class="category-letter">🔥</span>
+                        <h3>Top Picks do Algoritmo</h3>
+                    </div>
+                    <ul class="names-list">
+                        <li><strong>ALPHAFIX</strong> <span class="meaning">Leader + Solução</span></li>
+                        <li><strong>ALPHATECH</strong> <span class="meaning">Leader + Tech</span></li>
+                        <li><strong>ALPHAGEAR</strong> <span class="meaning">Leader + Engrenagem</span></li>
+                        <li><strong>APEXTEK</strong> <span class="meaning">Topo + Tech</span></li>
+                        <li><strong>CORETEK</strong> <span class="meaning">Núcleo + Tech</span></li>
+                        <li><strong>DRIVEFIX</strong> <span class="meaning">Dirigir + Fix</span></li>
+                        <li><strong>DRIVETEK</strong> <span class="meaning">Dirigir + Tech</span></li>
+                        <li><strong>FLUXTEK</strong> <span class="meaning">Fluxo + Tech</span></li>
+                        <li><strong>GRIPTEK</strong> <span class="meaning">Aderência + Tech</span></li>
+                        <li><strong>HARDTEK</strong> <span class="meaning">Pesado + Tech</span></li>
+                        <li><strong>MECHFIX</strong> <span class="meaning">Mecânica + Fix</span></li>
+                        <li><strong>PRIMEFIX</strong> <span class="meaning">Primeiro + Fix</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Mix & Match Section -->
+            <div class="mix-match-section">
+                <h3 class="mix-title">🧪 Laboratório: Mix & Match</h3>
+                <p class="mix-subtitle">Use esta fórmula para criar suas próprias combinações</p>
+
+                <div class="formula-grid">
+                    <div class="formula-box">
+                        <h4>Raízes (Bases)</h4>
+                        <div class="formula-tags">
+                            <span>Kraft</span><span>Auto</span><span>Tech</span><span>Mec</span>
+                            <span>Pro</span><span>Pick</span><span>Truck</span><span>Power</span>
+                            <span>Iron</span><span>Steel</span><span>ND</span><span>NDB</span>
+                        </div>
+                    </div>
+                    <div class="formula-operator">+</div>
+                    <div class="formula-box">
+                        <h4>Sufixos (Finais)</h4>
+                        <div class="formula-tags">
+                            <span>...TEK</span><span>...FIX</span><span>...ON</span>
+                            <span>...OR</span><span>...X</span><span>...GRAD</span>
+                            <span>...WORKS</span><span>...AUTO</span><span>...MEC</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Availability Section -->
+    <section id="availability" class="section availability-section">
+        <div class="container">
+            <h2 class="section-title">Verificação de <span class="highlight">Disponibilidade</span></h2>
+            <p class="section-subtitle">Análise de marcas registradas e domínios</p>
+
+            <div class="availability-table-wrapper">
+                <table class="availability-table">
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>INPI/Marca</th>
+                            <th>.com.br</th>
+                            <th>.com</th>
+                            <th>Instagram</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="availability-body">
+                        <!-- Será preenchido via JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="availability-legend">
+                <span class="legend-item"><span class="status-icon available">✅</span> Disponível</span>
+                <span class="legend-item"><span class="status-icon similar">⚠️</span> Similar existe</span>
+                <span class="legend-item"><span class="status-icon taken">❌</span> Registrado</span>
+                <span class="legend-item"><span class="status-icon pending">🔍</span> Verificando</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Typography Section -->
+    <section class="section typography-section">
+        <div class="container">
+            <h2 class="section-title">Psicologia <span class="highlight">Visual</span></h2>
+
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <h3>📐 Tipografia Extended</h3>
+                    <ul>
+                        <li>Fontes <strong>largas</strong> transmitem poder e robustez</li>
+                        <li>Melhor reconhecimento à distância</li>
+                        <li>Reduz esforço cognitivo (fluência)</li>
+                        <li>Sugestões: Archivo Black, Saira Extended</li>
+                        <li>Sans-serif = Modernidade + Inovação</li>
+                    </ul>
+                </div>
+
+                <div class="tip-card">
+                    <h3>🎨 Psicologia das Cores</h3>
+                    <ul>
+                        <li><strong>Azul Escuro:</strong> Confiança + Competência técnica</li>
+                        <li><strong>Preto:</strong> Autoridade + Durabilidade + Peso</li>
+                        <li><strong>Prata:</strong> Tecnologia + Modernidade (Apple style)</li>
+                        <li>Evitar vermelho na identidade principal</li>
+                        <li>Cores escuras = Objetos mais pesados/duráveis</li>
+                    </ul>
+                </div>
+
+                <div class="tip-card">
+                    <h3>🧠 Princípios Gestalt</h3>
+                    <ul>
+                        <li>Fechamento: Formas incompletas, cérebro completa</li>
+                        <li>Linhas abertas = Modernidade e liberdade</li>
+                        <li>Menos linhas para maior impacto visual</li>
+                        <li>Espaço negativo como parte do design</li>
+                        <li>Engajamento ativo do observador</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Dossiê Estratégico de Naming • Oficina Pick-up & Especializada</p>
+            <p class="footer-date">Janeiro 2026 • v2.0</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
